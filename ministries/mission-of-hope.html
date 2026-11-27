@@ -6,6 +6,25 @@
     <title>A Mission of Hope | Living Waters Community Church</title>
     <!-- Stepping up one directory level to reach our global assets folder -->
     <link rel="stylesheet" href="../assets/css/style.css">
+    <style>
+        .video-embed-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: var(--radius-sm);
+            background: #0f172a;
+        }
+        .video-embed-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
 </head>
 <body>
 
@@ -36,21 +55,21 @@
 
     <main class="media-container">
         <!-- Back Link Navigation Block -->
-        <p style="margin-bottom: 30px;"><a href="index.html" style="color: var(--accent-blue); text-decoration: none; font-weight: 600;">&larr; Back to All Ministries</a></p>
+        <p style="margin-bottom: 30px;"><a href="index.html" style="color: var(--accent-blue); text-decoration: none; font-weight: 600;">← Back to All Ministries</a></p>
 
         <!-- TWO COLUMN DETAILS LAYOUT -->
         <div class="media-split-row">
-            
-            <!-- Left Column: Active Outreach Programs -->
+
+            <!-- Left Column: Active Outreach Programs & Video Spotlight -->
             <div class="media-panel" style="flex: 2;">
-                
+
                 <!-- BRANCH 1: SUMMER LUNCH PROGRAM -->
                 <div style="background: var(--bg-light); border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: 30px; margin-bottom: 35px;">
                     <h3 style="color: var(--primary-blue); margin-bottom: 5px;">Ron Brown Memorial Lunch Program</h3>
                     <span style="display: inline-block; background: #e0f2fe; color: var(--accent-blue); font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 20px; text-transform: uppercase; margin-bottom: 15px;">Active Outreach</span>
-                    
+
                     <p>Providing regular weekday meals for local youth at the <strong>Oak Grove Community Center</strong> (11:30 AM – 12:30 PM). This vital community bridge fuels local families throughout the summer break gap.</p>
-                    
+
                     <div style="margin-top: 20px; background: var(--bg-white); padding: 20px; border-radius: var(--radius-sm); border-left: 4px solid var(--accent-blue);">
                         <h5 style="color: var(--primary-blue); margin-bottom: 10px;">Immediate Food Donations Needed:</h5>
                         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; font-size: 0.9rem; color: var(--text-muted);">
@@ -65,12 +84,12 @@
                 </div>
 
                 <!-- BRANCH 2: BACKPACK GIVEAWAY -->
-                <div style="background: var(--bg-white); border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: 30px;">
+                <div style="background: var(--bg-white); border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: 30px; margin-bottom: 35px;">
                     <h3 style="color: var(--primary-blue); margin-bottom: 5px;">Annual Backpack Giveaway</h3>
                     <p style="font-style: italic; color: var(--text-muted); font-size: 0.95rem; margin-bottom: 15px;">In Memory of Helen J. Stanfill</p>
-                    
+
                     <p>Equipping students for the upcoming school year with completely free new backpacks, school supplies, lunch, and available new or gently used clothing and shoes.</p>
-                    
+
                     <div style="margin: 20px 0; background: var(--bg-light); padding: 20px; border-radius: var(--radius-sm);">
                         <h5 style="color: var(--primary-blue); margin-bottom: 5px;">Event Logistics:</h5>
                         <p style="font-size: 0.95rem; margin-bottom: 4px;">📅 <strong>Friday, August 7th @ 11:30 AM</strong></p>
@@ -92,15 +111,13 @@
                     </div>
                 </div>
 
-            </div>
-
-            <!-- BRANCH 3: MONTHLY PANTRY OUTREACHES -->
+                <!-- BRANCH 3: MONTHLY PANTRY OUTREACHES -->
                 <div style="background: var(--bg-light); border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: 30px; margin-bottom: 35px;">
                     <h3 style="color: var(--primary-blue); margin-bottom: 5px;">Food Security & Pantry Services</h3>
                     <span style="display: inline-block; background: #dcfce7; color: #15803d; font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 20px; text-transform: uppercase; margin-bottom: 15px;">Monthly Distributions</span>
-                    
+
                     <p>To help combat food insecurity locally, we host two dedicated monthly distribution windows in partnership with regional networks:</p>
-                    
+
                     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px;">
                         <!-- Feeding America -->
                         <div style="background: var(--bg-white); padding: 20px; border-radius: var(--radius-sm); border-top: 4px solid var(--accent-blue); box-shadow: var(--card-shadow);">
@@ -108,7 +125,7 @@
                             <p style="font-size: 0.9rem; margin-bottom: 8px;">Our primary mass food distribution partnership providing fresh produce and grocery staples.</p>
                             <p style="font-size: 0.9rem; font-weight: 600; color: var(--accent-blue);">📅 2nd Tuesday of each month</p>
                         </div>
-                        
+
                         <!-- Elisha's Closet -->
                         <div style="background: var(--bg-white); padding: 20px; border-radius: var(--radius-sm); border-top: 4px solid var(--accent-blue); box-shadow: var(--card-shadow);">
                             <h5 style="color: var(--primary-blue); margin-bottom: 8px; font-size: 1.05rem;">Elisha's Closet Pantry</h5>
@@ -118,13 +135,37 @@
                     </div>
                 </div>
 
+                <!-- MINISTRY VIDEO SPOTLIGHT -->
+                <div style="background: var(--bg-white); border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: 30px;">
+                    <h3 style="color: var(--primary-blue); margin-bottom: 8px;">Mission of Hope Spotlight</h3>
+                    <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 20px;">Watch our community outreach video feature below or open it directly on YouTube.</p>
+
+                    <div class="video-embed-wrapper">
+                        <iframe
+                            src="https://www.youtube-nocookie.com/embed/BKhQMmSrvFQ"
+                            title="A Mission of Hope Outreach Video - Living Waters Community Church"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <p style="margin-top: 14px; font-size: 0.9rem;">
+                        <a href="https://youtu.be/BKhQMmSrvFQ" target="_blank" rel="noopener noreferrer" style="color: var(--accent-blue); font-weight: 600; text-decoration: none;">
+                            Watch on YouTube →
+                        </a>
+                    </p>
+                </div>
+
+            </div>
+
             <!-- Right Column: Leadership & Volunteer Action Card -->
             <div class="media-panel" style="flex: 1; text-align: center; justify-content: flex-start; height: max-content; background-color: var(--bg-light); border: 1px solid #e2e8f0; border-radius: var(--radius-lg); padding: 30px;">
                 <div class="staff-photo-placeholder" style="margin-top: 10px;">👥</div>
                 <h4>Outreach Leadership</h4>
                 <span class="staff-role" style="margin-bottom: 15px;">Dean & Dawn Thomas</span>
                 <p style="font-size: 0.9rem; margin-bottom: 25px; line-height: 1.6;">With constant branches of outreach activity running, volunteers are always needed to drop off supply donations, prep lunches, or help distribute packs.</p>
-                
+
                 <a href="mailto:office@livingwaterschurch.org?subject=A Mission of Hope Volunteering" class="btn-media-action" style="width: 100%;">Connect to Volunteer</a>
             </div>
 
@@ -149,7 +190,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 Living Waters Community Church. All rights reserved.</p>
+            <p>© 2026 Living Waters Community Church. All rights reserved.</p>
         </div>
     </footer>
 
